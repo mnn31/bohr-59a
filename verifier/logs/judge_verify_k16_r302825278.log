@@ -1,0 +1,7 @@
+selftest: fflu leading-minor test agrees with direct determinants on 200 random matrices
+direction 1: 150 cube blocks + M_1 PD (Sylvester/Bareiss), 119.1s
+direction 2: 150 cube blocks + M_2 PD (Sylvester/Bareiss), 241.7s
+B = 0.999999979403698  T <= 1.813641815168e-08  1 - B - T >= 2.459884e-09
+ACCEPT: K_2 >= 151412639/500000000  (302 PD matrices, 241.7s)
+
+[exited with code 0]

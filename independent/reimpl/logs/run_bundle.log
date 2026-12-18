@@ -1,0 +1,32 @@
+Tue Dec 15 12:01:35 UTC 2026
+sha256 59ffae2db3024509d2844cfefed79fb56de13fd0dfc115e952d8954bd6f573ef
+control: None
+r = 151412639/500000000 = 0.302825278
+B = 576460740430463617/576460752303423488 = 0.9999999794036978
+M_1: common denominator has 463 bits, max entry 512 bits
+M_2: common denominator has 463 bits, max entry 512 bits
+structural phase done (5.4s); 302 PD checks queued
+  PD ok M_2                    n=153 prec=256 min(piv/diag)=1.369e-03 5.2s [1/302]
+  PD ok M_1                    n=153 prec=256 min(piv/diag)=3.013e-03 6.0s [2/302]
+  PD ok C[m=(4, 0),i=2]        n=108 prec=256 min(piv/diag)=7.021e-05 1.4s [25/302]
+  PD ok C[m=(6, 0),i=2]        n= 81 prec=256 min(piv/diag)=8.268e-06 0.4s [50/302]
+  PD ok C[m=(3, 5),i=1]        n= 64 prec=256 min(piv/diag)=4.752e-07 0.3s [75/302]
+  PD ok C[m=(1, 8),i=2]        n= 52 prec=256 min(piv/diag)=2.571e-07 0.1s [100/302]
+  PD ok C[m=(1, 9),i=1]        n= 42 prec=256 min(piv/diag)=1.354e-06 0.1s [125/302]
+  PD ok C[m=(11, 0),i=1]       n= 32 prec=256 min(piv/diag)=3.813e-08 0.0s [150/302]
+  PD ok C[m=(12, 0),i=1]       n= 25 prec=256 min(piv/diag)=4.495e-08 0.0s [175/302]
+  PD ok C[m=(1, 12),i=2]       n= 22 prec=256 min(piv/diag)=3.705e-09 0.0s [200/302]
+  PD ok C[m=(0, 13),i=1]       n= 18 prec=256 min(piv/diag)=2.870e-08 0.0s [225/302]
+  PD ok C[m=(4, 11),i=1]       n= 15 prec=256 min(piv/diag)=1.620e-10 0.0s [250/302]
+  PD ok C[m=(9, 7),i=2]        n= 12 prec=256 min(piv/diag)=1.161e-11 0.0s [275/302]
+  PD ok C[m=(15, 0),i=2]       n=  9 prec=256 min(piv/diag)=2.107e-11 0.0s [300/302]
+PD checks passed: 302 of 302; smallest pivot/diagonal ratios: C[m=(0, 16),i=1] 7.443e-12, C[m=(16, 0),i=2] 7.443e-12, C[m=(0, 16),i=2] 8.442e-12, C[m=(16, 0),i=1] 8.442e-12
+tail upper bound (AM-GM, s=209/50) T <= 1.814085501375e-08 ; mpmath reference T = 0.00000001813641
+1 - B - T_upper = 2.4554472038e-09 (exact rational sign check)
+elapsed 60.4s
+RESULT: ACCEPT  K_2 >= 151412639/500000000 = 0.302825278000
+
+real	1m0.788s
+user	1m53.342s
+sys	0m0.351s
+exit=0

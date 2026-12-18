@@ -1,0 +1,15 @@
+== ctl_negP
+REJECT block m=(1, 7) dir 1: minor 1 <= 0
+exit=0
+== ctl_Z0_bump
+REJECT M_1: minor 6 <= 0
+exit=0
+== ctl_r_plus_2e-9
+REJECT M_1: minor 151 <= 0
+exit=0
+== ctl_B_plus_3e-9
+direction 1: 150 cube blocks + M_1 PD (Sylvester/Bareiss), 120.5s
+direction 2: 150 cube blocks + M_2 PD (Sylvester/Bareiss), 241.4s
+B = 0.999999982403698  T <= 1.813641815168e-08  1 - B - T >= -5.401159e-10
+REJECT: tail
+exit=0

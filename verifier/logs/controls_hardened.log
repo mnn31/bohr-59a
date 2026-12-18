@@ -1,0 +1,9 @@
+== control float_in_P
+AssertionError: non-integer value in certificate: 754775382339326.5
+exit=0
+== control neg_Rd
+AssertionError: Rd/Cd index out of range
+exit=0
+== control neg_P
+REJECT: cube block m=(1, 2) dir 1 not PD (nonpos diag)
+exit=0

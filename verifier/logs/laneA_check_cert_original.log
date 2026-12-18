@@ -1,0 +1,12 @@
+Z0 stored border nonzeros: 0 (zeroed; check_cert inserts the exact border)
+Z border entries skipped from stored lists: 0
+wrote xcheck_C/k16_r302825278
+direction 1: 150 cube blocks PD (31.1s, {'congruence': 70, 'dd_fail': 80, 'fflu': 80})
+direction 2: 150 cube blocks PD (61.5s, {'congruence': 146, 'dd_fail': 154, 'fflu': 154})
+main LMI M_1 PD
+main LMI M_2 PD
+K=16 r=151412639/500000000 = 0.302825278000000
+B = 576460740430463617/576460752303423488 = 0.999999979403698
+T <= 1.813642e-08 (exact rational upper bound)
+slack 1 - B - T = 2.459884e-09 > 0
+ALL CHECKS PASSED: 300 cube blocks + 2 main LMIs PD exactly; K_2 >= 151412639/500000000  ({'congruence': 148, 'dd_fail': 154, 'fflu': 154}, 62.2s)

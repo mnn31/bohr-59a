@@ -1,0 +1,11 @@
+Tue Dec 15 12:05:20 UTC 2026
+== (cd independent/reimpl && python3 test_interval_pd.py)
+trials 300, exact PD: 205 interval agrees: 300
+hilbert12 exact True iv128 True iv256 True
+perturbed exact False iv256 False
+exit=0
+== python3 -I independent/reimpl/sanity_extremal.py
+W16(r0) = 0.99999997809937318387  B = 0.99999997940369778245  B - W16 = 1.30432e-9
+W80(r0) = 0.9999999921418772884 (<1 expected since r0 < rho*)
+W80(rho*+1e-12) = 1.0000000000052704146
+exit=0

@@ -1,0 +1,57 @@
+Tue Dec 15 12:01:35 UTC 2026
+== SHA-256
+k16_r302825278.json: OK
+verify_sparse.py: OK
+judge_verify.py: OK
+controls.py: OK
+crosscheck_laneA/check_cert.py: OK
+crosscheck_laneA/from_laneC.py: OK
+== verify_sparse.py (exact integer Gram residual, Arb tail)
+  direction 1: 150 cube blocks PD, M_1 PD (gram-residual t=60); 5.0s
+  direction 2: 150 cube blocks PD, M_2 PD (gram-residual t=60); 10.7s
+  B = 0.999999979403698, tail T = [1.813641815e-8 +/- 1.68e-18], 1 - B - T = [2.459884066e-9 +/- 1.26e-19]
+ACCEPT: K_2 >= r = 151412639/500000000 = 0.302825278000000  (302 PD blocks, 10.7s)
+== red controls
+ok  unmodified                 -> ACCEPT   [ACCEPT: K_2 >= r = 151412639/500000000 = 0.302825278000000  (302 PD blocks, 12.6s)]
+ok  r_plus_2e-9                -> REJECT   [REJECT: main LMI M_1 not PD (float lam_min -2.986e-06 < 0 (not proven PD))]
+ok  r_upper_record             -> REJECT   [REJECT: main LMI M_1 not PD (float lam_min -2.345e-06 < 0 (not proven PD))]
+ok  B_minus_1e-9               -> REJECT   [REJECT: main LMI M_1 not PD (float lam_min -2.365e-07 < 0 (not proven PD))]
+ok  B_plus_3e-9                -> REJECT   [REJECT: B + T < 1 not proven]
+ok  P_negative_diag            -> REJECT   [REJECT: cube block m=(2, 0) dir 1 not PD (nonpos diag)]
+ok  P_float_entry              -> REJECT   [AssertionError: non-integer value in certificate: 754775382339326.5]
+ok  Zm_entry_plus_quarter      -> REJECT   [REJECT: cube block m=(1, 2) dir 1 not PD (float lam_min -9.365e-01 < 0 (not proven PD))]
+ok  Zm_entry_off_support       -> REJECT   [AssertionError: D_1(Z_(3, 0)) entry (3, 0),(0, 16) outside block support]
+ok  cube_block_dropped         -> REJECT   [AssertionError: one cube entry per m with |m|>=2]
+ok  cube_block_duplicated      -> REJECT   [AssertionError: duplicate cube entry]
+ok  Rd_index_negative          -> REJECT   [AssertionError: Rd/Cd index out of range]
+ok  Z0_asymmetric              -> REJECT   [AssertionError: Z0 symmetric]
+ok  Z0_entry_plus_eighth       -> REJECT   [REJECT: main LMI M_1 not PD (float lam_min -6.560e+02 < 0 (not proven PD))]
+ok  Z0_border_nonzero          -> REJECT   [AssertionError: Z0 border placeholders must be 0]
+ok  K_wrong                    -> REJECT   [AssertionError: monomial order]
+ok  cube_diag_minus_2e-9       -> REJECT   [REJECT: cube block m=(2, 0) dir 1 not PD (float lam_min -3.289e-08 < 0 (not proven PD))]
+ALL 17 CONTROLS AS EXPECTED
+== judge_verify.py (Sylvester minors by fraction-free LU, no floating point)
+selftest: fflu leading-minor test agrees with direct determinants on 200 random matrices
+direction 1: 150 cube blocks + M_1 PD (Sylvester/Bareiss), 131.5s
+direction 2: 150 cube blocks + M_2 PD (Sylvester/Bareiss), 264.5s
+B = 0.999999979403698  T <= 1.813641815168e-08  1 - B - T >= 2.459884e-09
+ACCEPT: K_2 >= 151412639/500000000  (302 PD matrices, 264.5s)
+== lane A checker on the dense embedding
+Z0 stored border nonzeros: 0 (zeroed; check_cert inserts the exact border)
+Z border entries skipped from stored lists: 0
+wrote <tmp>/k16
+direction 1: 150 cube blocks PD (165.7s, {'congruence': 70, 'dd_fail': 80, 'fflu': 80})
+direction 2: 150 cube blocks PD (334.6s, {'congruence': 146, 'dd_fail': 154, 'fflu': 154})
+main LMI M_1 PD
+main LMI M_2 PD
+K=16 r=151412639/500000000 = 0.302825278000000
+B = 576460740430463617/576460752303423488 = 0.999999979403698
+T <= 1.813642e-08 (exact rational upper bound)
+slack 1 - B - T = 2.459884e-09 > 0
+ALL CHECKS PASSED: 300 cube blocks + 2 main LMIs PD exactly; K_2 >= 151412639/500000000  ({'congruence': 148, 'dd_fail': 154, 'fflu': 154}, 335.3s)
+RESULT: PASS
+
+real	11m19.327s
+user	21m56.526s
+sys	0m2.591s
+exit=0

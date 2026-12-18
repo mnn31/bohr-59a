@@ -1,0 +1,7 @@
+== P_negdiag: RESULT: REJECT (2 failures)
+== Zm_offsupport: RESULT: REJECT (2 failures)
+== Z0_entry: RESULT: REJECT (2 failures)
+== B_down: RESULT: REJECT (2 failures)
+== B_up: RESULT: REJECT (1 failures)
+== r_up: RESULT: REJECT (2 failures)
+== Q_scale: RESULT: REJECT (300 failures)

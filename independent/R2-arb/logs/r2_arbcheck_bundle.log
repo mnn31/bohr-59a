@@ -1,0 +1,10 @@
+Tue Dec 15 12:05:11 UTC 2026
+dir 1: 150 blocks + M_1 PD (Arb LDL); M_1 min pivot/diag = 3.013e-03; min block pivot/diag so far = 7.443e-12; 3s
+dir 2: 150 blocks + M_2 PD (Arb LDL); M_2 min pivot/diag = 1.369e-03; min block pivot/diag so far = 7.443e-12; 5s
+T = [1.81364181517e-8 +/- 2.02e-20]  slack = [2.45988406587e-9 +/- 4.45e-21]
+ACCEPT r = 151412639/500000000 (0.302825278000), 300 blocks + 2 main LMIs, 5s
+
+real	0m5.467s
+user	0m5.392s
+sys	0m0.036s
+exit=0

@@ -1,0 +1,10 @@
+== <work>/CANDIDATE/k16_r302825278.json
+59ffae2db3024509d2844cfefed79fb56de13fd0dfc115e952d8954bd6f573ef  <work>/CANDIDATE/k16_r302825278.json
+  direction 1: 150 cube blocks PD, M_1 PD (gram-residual t=60); 4.3s
+  direction 2: 150 cube blocks PD, M_2 PD (gram-residual t=60); 8.5s
+  B = 0.999999979403698, tail T = [1.813641815e-8 +/- 1.68e-18], 1 - B - T = [2.459884066e-9 +/- 1.26e-19]
+ACCEPT: K_2 >= r = 151412639/500000000 = 0.302825278000000  (302 PD blocks, 8.5s)
+
+real	0m8.628s
+user	0m18.267s
+sys	0m0.060s

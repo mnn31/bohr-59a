@@ -1,0 +1,55 @@
+== tamper_B_down1e-9.json
+ laneC: REJECT: main LMI M_1 not PD (float lam_min -2.365e-07 < 0 (not proven PD))
+ exit=1
+ R2arb: REJECT M_1: pivot 152 not provably > 0
+ exit=1
+== tamper_B_up3e-9.json
+ laneC: REJECT: B + T < 1 not proven
+ exit=1
+ R2arb: REJECT tail
+ exit=1
+== tamper_P_neg.json
+ laneC: REJECT: cube block m=(2, 0) dir 1 not PD (nonpos diag)
+ exit=1
+ R2arb: REJECT cube block m=(2, 0) dir 1: pivot 0 not provably > 0
+ exit=1
+== tamper_Pfloat.json
+ laneC: ACCEPT: K_2 >= r = 151412639/500000000 = 0.302825278000000  (302 PD blocks, 16.3s)
+ exit=0
+ R2arb: AssertionError
+ exit=1
+== tamper_Z0_border.json
+ laneC: AssertionError: Z0 border placeholders must be 0
+ exit=1
+ R2arb: AssertionError
+ exit=1
+== tamper_Z0_bump.json
+ laneC: REJECT: main LMI M_1 not PD (nonpos diag)
+ exit=1
+ R2arb: REJECT M_1: pivot 5 not provably > 0
+ exit=1
+== tamper_Zcol0.json
+ laneC: AssertionError: Z_m entry index (column 0 is prescribed)
+ exit=1
+ R2arb: AssertionError
+ exit=1
+== tamper_Zdup.json
+ laneC: AssertionError
+ exit=1
+ R2arb: AssertionError
+ exit=1
+== tamper_r_up1e-9.json
+ laneC: REJECT: main LMI M_1 not PD (float lam_min -1.471e-06 < 0 (not proven PD))
+ exit=1
+ R2arb: REJECT M_1: pivot 150 not provably > 0
+ exit=1
+== tamper_r_up2e-10.json
+ laneC: REJECT: main LMI M_1 not PD (float lam_min -1.640e-07 < 0 (not proven PD))
+ exit=1
+ R2arb: REJECT M_1: pivot 152 not provably > 0
+ exit=1
+== tamper_support.json
+ laneC: AssertionError: D_1(Z_(2, 0)) entry (16, 0),(16, 0) outside block support
+ exit=1
+ R2arb: AssertionError: ('support', (2, 0), 1, (16, 0), (16, 0))
+ exit=1

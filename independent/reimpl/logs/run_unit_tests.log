@@ -1,0 +1,3 @@
+trials 300, exact PD: 205 interval agrees: 300
+hilbert12 exact True iv128 True iv256 True
+perturbed exact False iv256 False

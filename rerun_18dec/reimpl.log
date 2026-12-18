@@ -1,0 +1,27 @@
+sha256 59ffae2db3024509d2844cfefed79fb56de13fd0dfc115e952d8954bd6f573ef
+control: None
+r = 151412639/500000000 = 0.302825278
+B = 576460740430463617/576460752303423488 = 0.9999999794036978
+M_1: common denominator has 463 bits, max entry 512 bits
+M_2: common denominator has 463 bits, max entry 512 bits
+structural phase done (3.3s); 302 PD checks queued
+  PD ok M_2                    n=153 prec=256 min(piv/diag)=1.369e-03 3.6s [3/302]
+  PD ok M_1                    n=153 prec=256 min(piv/diag)=3.013e-03 3.8s [4/302]
+  PD ok C[m=(4, 0),i=2]        n=108 prec=256 min(piv/diag)=7.021e-05 1.1s [25/302]
+  PD ok C[m=(0, 6),i=2]        n= 82 prec=256 min(piv/diag)=9.190e-06 0.4s [50/302]
+  PD ok C[m=(3, 5),i=2]        n= 64 prec=256 min(piv/diag)=1.709e-06 0.2s [75/302]
+  PD ok C[m=(8, 1),i=1]        n= 52 prec=256 min(piv/diag)=2.571e-07 0.1s [100/302]
+  PD ok C[m=(10, 0),i=2]       n= 39 prec=256 min(piv/diag)=1.425e-06 0.0s [125/302]
+  PD ok C[m=(11, 0),i=2]       n= 31 prec=256 min(piv/diag)=5.511e-06 0.0s [150/302]
+  PD ok C[m=(1, 11),i=1]       n= 27 prec=256 min(piv/diag)=1.550e-07 0.0s [175/302]
+  PD ok C[m=(12, 1),i=2]       n= 21 prec=256 min(piv/diag)=1.124e-08 0.0s [200/302]
+  PD ok C[m=(13, 0),i=2]       n= 18 prec=256 min(piv/diag)=2.870e-08 0.0s [225/302]
+  PD ok C[m=(4, 11),i=1]       n= 15 prec=256 min(piv/diag)=1.620e-10 0.0s [250/302]
+  PD ok C[m=(9, 7),i=2]        n= 12 prec=256 min(piv/diag)=1.161e-11 0.0s [275/302]
+  PD ok C[m=(16, 0),i=2]       n=  6 prec=256 min(piv/diag)=7.443e-12 0.0s [300/302]
+PD checks passed: 302 of 302; smallest pivot/diagonal ratios: C[m=(0, 16),i=1] 7.443e-12, C[m=(16, 0),i=2] 7.443e-12, C[m=(0, 16),i=2] 8.442e-12, C[m=(16, 0),i=1] 8.442e-12
+tail upper bound (AM-GM, s=209/50) T <= 1.814085501375e-08 ; mpmath reference T = 0.00000001813641
+1 - B - T_upper = 2.4554472038e-09 (exact rational sign check)
+elapsed 24.9s
+RESULT: ACCEPT  K_2 >= 151412639/500000000 = 0.302825278000
+exit 0
